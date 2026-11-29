@@ -69,8 +69,7 @@ if __name__ == "__main__":
 
 # ==========================   
 # Informativo:
-# Variables (matriz_inventario, articulo, codigo, nombre, stock_actual, stock_minimo, cantidad) y Funciones (calcular_cantidad_a_pedir, procesar_inventario) utilizadas en el código.
-#Informativo:
+# Variables (matriz_inventario, articulo, codigo, nombre, stock_actual, stock_minimo, cantidad) utilizadas en el código.
 # Funciones (calcular_cantidad_a_pedir, procesar_inventario, main) utilizadas en el código.
 # Estructuras de control (if, else, for, return, print, range,__name__,__main__) utilizadas en el código.
 # ==========================   
